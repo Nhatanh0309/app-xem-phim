@@ -1,0 +1,12 @@
+{
+  "name": "movie-app-main",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix BackEnd\" \"npm run start --prefix FrontEnd\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+
+
